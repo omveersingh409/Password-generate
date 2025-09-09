@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="style1.css">
+    
+</head>
+<body>
+    <div class="container">
+
+        <h1>Password Generator</h1>
+
+        <div class="display-container">
+            <input readonly placeholder="password" class="display" data-passwordDisplay>
+
+            <button class="copyBtn" data-copy>
+                <span class="tooltip" data-copyMsg></span>
+                <img src="./assets/copy.svg" alt="copy" width="23" height="23">
+            </button>
+
+        </div>
+
+        <div class="input-container">
+
+            <!--password length section-->
+            <div class="length-container">
+                <p>Password Length</p>
+                <p data-lengthNumber>0</p>
+            </div>
+            <!--slider-->
+            <input type="range" min="1" max="20" class="slider" step="1" data-lengthslider>
+
+            <!--checkboxes-->
+            <div class="check">
+                <input type="checkbox" id="uppercase">
+                <label class="text" for="uppercase">Includes uppercase letters</label>
+            </div>
+
+              <div class="check">
+                <input type="checkbox" id="lowercase">
+                <label  for="lowercase">Includes lowercase letters</label>
+            </div>
+            
+            <div class="check">
+                <input type="checkbox" id="numbers">
+                <label class="text" for="numbers">Includes numbers </label>
+            </div>
+            
+            <div class="check">
+                <input type="checkbox" id="symbols">
+                <label class="text" for="symbols">Includes symbols </label>
+            </div>
+
+            <!--strength section-->
+            <div class="strength-container">
+                <p>strength</p>
+                <div class="indicator" data-indicator></div>
+            </div>
+            
+           <!--generate password-->
+           <button class="Generate-button">
+            Generate Password
+           </button>
+
+        </div>
+
+    </div>
+    <script src="script1.js"></script>
+    
+</body>
+</html>
